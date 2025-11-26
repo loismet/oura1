@@ -1,0 +1,72 @@
+/**************/
+/* CSS REMEDY */
+/**************/
+*,
+*::after,
+*::before {
+  box-sizing: border-box;
+}
+
+/*********************/
+/* CUSTOM PROPERTIES */
+/*********************/
+:root {
+  /* startje */
+  --color-text: #111;
+  --color-background: #eee;
+}
+
+/****************/
+/* JOUW STYLING */
+/****************/
+
+/* jouw code */
+html,
+body {
+  overflow-x: hidden;
+}
+
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 20px;
+}
+
+.nav {
+  list-style: none;
+  display: flex;
+
+  gap: 30px;
+}
+
+.nav li a {
+  text-decoration: none;
+  color: #333;
+  font-size: 18px;
+}
+
+.backgroundbegin {
+  background-image: url(/images/homepage.jpg);
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+.hero-rings {
+  height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  padding: 20px;
+}
+
+.hero-rings h2 {
+  font-size: 4em;
+}
+
+.hero-rings button {
+  background-color: dodgerblue;
+  border: #111;
+}
