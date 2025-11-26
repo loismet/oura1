@@ -16,14 +16,13 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Auteur:
-  Sanne 't Hooft (vervangen door jouw naam)
+  Loïs Metzelaar
 
   #### Je startniveau:
-  hier je startniveau (kies uit zwart, rood óf blauw)
+  Blauw
 
   #### Je focus:
-  hier je focus (kies uit responsive óf surface plane)
- 
+  Responsive
 </details>
 
 
@@ -36,15 +35,25 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken voor kick-off werkgroep</summary>
 
   ### Je opdracht:
-  link naar de website die je gaat namaken óf de naam/omschrijving van je eigen ontwerp
+  Ik ga de homepage en de pagina voor vrouwen mkaen 
 
   #### Screenshot(s) van de eerste pagina (small screen): 
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  Homepage
+ <img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/4a44f725-f088-4b05-b55c-6b63fbabe852" />
+<img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/7d63df71-2ffe-4786-a153-9a03abdfe4e6" />
+<img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/a629ff1a-8499-4596-9430-2e7471cd8dd0" />
+<img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/0a6ad715-fbf8-45ee-abf9-277e544fc5fa" />
+
+
 
   #### Screenshot(s) van de tweede pagina (small screen):
-  hier de naam van de pagina  
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="omschrijving van de pagina">
+  Gezondheid van vrouwen
+ <img width="663" height="645" alt="image" src="https://github.com/user-attachments/assets/0177ba8c-a83c-4531-a884-031aa5cbbdfa" />
+ <img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/f7952569-9850-4b63-911f-d95112ef6670" />
+ <img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/d7a91223-ce98-4188-9913-9ac7421d2c1f" />
+ <img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/6745a363-6357-4580-b46a-2fa9968c3312" />
+
+
  
 </details>
 
@@ -56,9 +65,18 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken na test in 2<sup>e</sup> werkgroep</summary>
 
   ### Bevindingen
-  Lijst met je bevindingen die in de test naar voren kwamen:
+  goed
+  - Met de tabtoets kan ik makkelijk door de pagina komen
+  - alle fotos worden goed en volledig voorgelezen.
+  - Hij pakt alle koppen
+    
 
+  Kan beter
+  - Hij slaat enkele dingen over in de fotos
+  - De volgorde gaat niet goed, hij spirngt van ene naar andere plek in de website. dit is niet constant het geval
+    
 </details>
+
 
 
 
@@ -68,10 +86,26 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   <summary>uitwerken na afloop 3<sup>e</sup> werkgroep</summary>
 
   ### de hele pagina: 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van de hele pagina">
+  <img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/ab38f525-31c6-451f-ae49-4764419a763f" />
+- background Image
+- Nav
+  
+- H1 (ontzichtbaat)
+  
+- p
+- H2
+- p
+- button
+  
+- image > p0
+  
+- images
+- 
 
   ### dynamisch deel (bijv menu): 
-  <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van een dynamisch deel">
+  <img width="788" height="1692" alt="image" src="https://github.com/user-attachments/assets/9104eed7-edfa-4352-bd7f-39b80120956e" />
+
+
 
   ### wellicht nog een dynamisch deel (bijv filter): 
   <img src="readme-images/dummy-plaatje.jpg" width="375px" alt="breakdown van nog een dynamisch deel">
