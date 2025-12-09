@@ -138,10 +138,7 @@ Nb. Door *open* toe te voegen aan een *details* element kun je deze standaard op
   ### Verslag van meeting
   hier na afloop snel de uitkomsten van de meeting vastleggen
 
-  - punt 1
-  - punt 2
-  - nog een punt
-  - ...
+Gehad over de indeling van mijn breakdownschets en daarbij ook het gebruik van nth type ipv classes. EN hoe ik dit het beste zou kunnen doen. Verder gekeken naar of de website goed genoeg is voor beoordeling. Nu vooral dus verder gaan met het geheel html erin zettenen als alle html erin staat pas beginnen aan de css dit maakat het voor het geheel een heel stuk makkelijker. 
 
 </details>
 
